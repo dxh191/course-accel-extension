@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <h1>网课加速神器</h1>
+    <div class="rate-display"><span id="rate">1.00</span><span class="x">x</span></div>
+    <input type="range" id="slider" min="0.25" max="16" step="0.25" value="1">
+    <div class="presets">
+      <button data-r="0.75">0.75</button>
+      <button data-r="1">1</button>
+      <button data-r="1.5">1.5</button>
+      <button data-r="2">2</button>
+      <button data-r="4">4</button>
+      <button data-r="8">8</button>
+      <button data-r="16">16</button>
+    </div>
+    <label class="lock"><input type="checkbox" id="lock" checked> 锁定倍速（防止平台重置）</label>
+    <label class="lock"><input type="checkbox" id="autoNext" checked> 视频播完自动下一讲</label>
+    <label class="lock"><input type="checkbox" id="guardPopup" checked> 自动处理「继续观看 / 确定」弹窗（华为人才在线）</label>
+    <p class="tips">快捷键：<b>+</b> / <b>-</b> 调速，<b>0</b> 复位。视频右下角也有控制面板（进度 / ⏭ 下一讲）。</p>
+    <p class="domain">v2.3.0 · 支持：华为人才在线 / 时习之、学习通 / 超星、头歌 等 HTML5 视频站点</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

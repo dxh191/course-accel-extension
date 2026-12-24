@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, "Microsoft YaHei", sans-serif;
+  width: 260px;
+  background: #14181f;
+  color: #fff;
+}
+.app { padding: 16px; }
+h1 { font-size: 15px; font-weight: 700; margin-bottom: 12px; color: #2b6cff; }
+.rate-display {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 10px;
+}
+.rate-display .x { font-size: 18px; opacity: .6; margin-left: 2px; }
+#slider { width: 100%; accent-color: #2b6cff; margin-bottom: 12px; }
+.presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 12px; }
+.presets button {
+  background: #232a36; color: #fff; border: none; border-radius: 6px;
+  padding: 7px 0; font-size: 12px; cursor: pointer;
+}
+.presets button:hover { background: #2b6cff; }
+.lock { display: flex; align-items: flex-start; gap: 6px; font-size: 12px; color: #c4ccd8; margin-bottom: 8px; line-height: 1.4; }
+.lock input { accent-color: #2b6cff; margin-top: 2px; flex: none; }
+.tips { font-size: 11px; color: #9aa4b2; line-height: 1.6; margin-bottom: 6px; }
+.tips b { color: #2b6cff; }
+.domain { font-size: 11px; color: #6b7585; }
